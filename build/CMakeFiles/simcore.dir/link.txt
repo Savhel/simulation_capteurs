@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsimcore.a CMakeFiles/simcore.dir/simcore_autogen/mocs_compilation.cpp.o CMakeFiles/simcore.dir/src/args.cpp.o CMakeFiles/simcore.dir/src/scheduler.cpp.o CMakeFiles/simcore.dir/src/sensor.cpp.o CMakeFiles/simcore.dir/src/server.cpp.o CMakeFiles/simcore.dir/src/simulation.cpp.o CMakeFiles/simcore.dir/src/statistics.cpp.o
+/usr/bin/ranlib libsimcore.a

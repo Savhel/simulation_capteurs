@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/simulation_cli.dir/simulation_cli_autogen/mocs_compilation.cpp.o CMakeFiles/simulation_cli.dir/src/main.cpp.o -o simulation_cli  libsimcore.a -lpthread 
